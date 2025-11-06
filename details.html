@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل دورة الطرز والتصميم - BOUKHALFA WAHID</title>
+    
+<script src="https://cdn.tailwindcss.com"></script>
+    
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* إعداد الخط الافتراضي لـ Inter ودعم RTL */
+        body {
+            font-family: 'Inter', sans-serif;
+            direction: rtl;
+            min-height: 100vh; 
+            overflow-x: hidden; 
+
+            /* 1. القاعدة اللونية: تدرج داكن وغني */
+            background-color: #0f0f0f;
+            background-image: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%);
+            
+            /* 2. نمط التطريز الخفي: شكل نجمي/ماسي بلمسة ذهبية خافتة جدًا (3%) */
+            /* هذا النمط يضيف ملمسًا مستوحى من الغرز والتكرار الهندسي في التصميم */
+            background-image: 
+                linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%),
+                url("data:image/svg+xml,%3Csvg width='15' height='15' viewBox='0 0 15 15' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M.5 14.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm14 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM7.5 7.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z' fill='%23facc15' opacity='.03'/%3E%3C/svg%3E");
+            background-size: auto, 15px 15px; /* التدرج يغطي، والنمط يتكرر */
+            background-repeat: no-repeat, repeat;
+            background-attachment: fixed;
+        }
+
+        /* خلفية الهيدر الداكنة */
+        .header-bg {
+            background-color: #0a0a0a;
+        }
+        /* بطاقة القسم الرئيسية بتصميم مميز */
+        .section-card {
+            background-color: #1a1a1a;
+            border-right: 4px solid #facc15; /* yellow-400 */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .section-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        }
+        /* تمييز السعر */
+        .price-highlight {
+            background: linear-gradient(135deg, #facc15 0%, #eab308 100%); /* تدرج أصفر */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5));
+        }
+        /* تصميم الخلفية للقسم الرئيسي لتعطي عمقًا (تأثيرات ضوئية خافتة) */
+        .main-content-bg {
+            position: relative;
+            z-index: 1; 
+        }
+        .main-content-bg::before,
+        .main-content-bg::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            opacity: 0.05; 
+            filter: blur(80px); 
+            z-index: -1; 
+        }
+        .main-content-bg::before {
+            background-color: #facc15; /* أصفر خافت */
+            top: 10%;
+            left: -5%;
+        }
+        .main-content-bg::after {
+            background-color: #22c55e; /* أخضر خافت */
+            bottom: 5%;
+            right: -5%;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+
+    
+<script src="https://unpkg.com/lucide@latest"></script>
+
+    <header class="header-bg shadow-xl py-4 border-b-4 border-yellow-400/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-yellow-400">
+                تفاصيل دورة الطرز
+            </h1>
+            <a href="index.html" class="px-5 py-2 bg-green-500 hover:bg-green-600 rounded-full text-white font-semibold transition duration-200 shadow-lg flex items-center space-x-2 space-x-reverse">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                <span>العودة للصفحة الرئيسية</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16 main-content-bg">
+
+        
+<div class="grid lg:grid-cols-3 gap-8">
+            
+            
+<div class="section-card lg:col-span-1 p-8 rounded-2xl shadow-2xl space-y-4 border-t-4 border-green-500">
+                <h2 class="text-3xl font-bold text-yellow-400 mb-6 flex items-center space-x-3 space-x-reverse">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+                    <span>البطاقة التقنية</span>
+                </h2>
+                
+                
+<div class="space-y-6">
+                    
+<div class="flex items-center space-x-4 space-x-reverse border-b border-gray-700 pb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a4 4 0 0 1 4-4h12c1.7 0 3 1.3 3 3v10a3 3 0 0 1-3 3H8a4 4 0 0 1-4-4V10z"/><path d="M16 4H8a4 4 0 0 0-4 4"/></svg>
+                        <div>
+                            <p class="text-sm text-gray-400">البرنامج المستعمل:</p>
+                            <p class="text-xl font-bold text-white">Wilcom embroidery studio e2</p>
+                        </div>
+                    </div>
+
+                    
+<div class="flex items-center space-x-4 space-x-reverse border-b border-gray-700 pb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <div>
+                            <p class="text-sm text-gray-400">مدة الدورة:</p>
+                            <p class="text-lg text-gray-300">16 حصة</p>
+                        </div>
+                    </div>
+                    
+                    
+<div class="flex items-center space-x-4 space-x-reverse border-b border-gray-700 pb-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M12 15h.01"/><path d="M16 15h.01"/><path d="M8 19h.01"/></svg>
+                        <div>
+                            <p class="text-sm text-gray-400">توقيت كل حصة:</p>
+                            <p class="text-lg text-gray-300">من 09:00 صباحاً إلى 03:00 مساءً</p>
+                        </div>
+                    </div>
+
+                    
+<div class="bg-gray-800 p-4 rounded-xl text-center shadow-inner">
+                        <p class="text-xl font-semibold text-green-400 mb-1">تكلفة الدورة الإجمالية:</p>
+                        <p class="text-5xl font-extrabold price-highlight leading-none">80,000 دج</p>
+                        <p class="text-sm text-gray-400 pt-1">(قابلة للتقسيط على أربعة أشهر)</p>
+                    </div>
+                </div>
+            </div>
+
+            
+<div class="section-card lg:col-span-2 p-8 rounded-2xl shadow-2xl space-y-6">
+                <h2 class="text-3xl font-bold text-yellow-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    <span>نظرة عامة ومميزات الدورة</span>
+                </h2>
+                <div class="grid md:grid-cols-2 gap-6 text-lg">
+                    
+<ul class="space-y-4 pr-4 text-gray-300">
+                        <li class="flex items-start space-x-3 space-x-reverse">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 w-5 h-5 mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span class="font-semibold text-white">البداية من الصفر:</span> تكوين شامل للمبتدئين من كل المستويات والأعمار.
+                        </li>
+                        <li class="flex items-start space-x-3 space-x-reverse">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 w-5 h-5 mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V22"/><path d="M14 14.66V22"/><path d="M8 10V22"/><path d="M16 10V22"/><path d="M12 14.66V22"/></svg>
+                            <span class="font-semibold text-white">تجهيزات كاملة:</span> توفير جميع الوسائل التعليمية (أجهزة الكمبيوتر وماكينات الطرز).
+                        </li>
+                        <li class="flex items-start space-x-3 space-x-reverse">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 w-5 h-5 mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s5-4 10-4 10 4 10 4"/><path d="M12 2v20"/></svg>
+                            <span class="font-semibold text-white">لغة التدريس:</span> عربية وفرنسية، لضمان الفهم الشامل.
+                        </li>
+                    </ul>
+                    
+                    
+<ul class="space-y-4 pr-4 text-gray-300">
+                        <li class="flex items-start space-x-3 space-x-reverse">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 w-5 h-5 mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+                            <span class="font-semibold text-white">تطبيق عملي:</span> الدورة تطبيقية 100% لترسيخ المهارات.
+                        </li>
+                        <li class="flex items-start space-x-3 space-x-reverse">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="text-green-400 w-5 h-5 mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h.01"/><path d="M16 12h.01"/><path d="M8 12h.01"/><path d="M21 12c0 4.42-3.36 8-8 8s-8-3.58-8-8 3.36-8 8-8 8 3.58 8 8z"/></svg>
+                            <span class="font-semibold text-white">متابعة متقدمة:</span> دعم فني ومتابعة بعد الدورة بتقنية عالية ومتقدمة.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        
+<section class="space-y-10">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-yellow-400 text-center pb-6 border-b-2 border-yellow-400/50">
+                المحاور التفصيلية للدورة
+            </h2>
+
+            
+<div class="grid md:grid-cols-2 gap-8">
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s5-4 10-4 10 4 10 4"/><path d="M12 2v20"/></svg>
+                        <span>المحور الأول: أساسيات البرنامج والرسم الفكتوري</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>اكتشاف واجهة البرنامج وتعديلها حسب متطلبات التصميم.</li>
+                        <li>شرح اختيار نوع القماش الأوتوماتيكي.</li>
+                        <li>التعرف على نظام الإحداثيات والتحكم به.</li>
+                        <li>تعديل الورقة الميليمترية حسب متطلبات التصميم.</li>
+                        <li>بداية الرسم الفكتوري والتحكم به هندسياً.</li>
+                        <li>استعمال أدوات التحديد وإعادة التشكيل البسيطة والمعقدة.</li>
+                        <li>التناظر المحوري والدائري، وأدوات التنظيم.</li>
+                        <li>شريط إعادة التشكيل والتراكيب المتاح استعمالها.</li>
+                    </ul>
+                </div>
+                
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a4 4 0 0 1 4-4h12c1.7 0 3 1.3 3 3v10a3 3 0 0 1-3 3H8a4 4 0 0 1-4-4V10z"/><path d="M16 4H8a4 4 0 0 0-4 4"/></svg>
+                        <span>المحور الثاني: مداخل الطرز وتقنيات الغرز</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>مداخل الطرز الخمسة (شرح بالتفصيل، الإنشاء، التعديل، والخصائص).</li>
+                        <li>مداخل الرسم باليد الحرة وتقنيات الرسم اليدوي الدقيق.</li>
+                        <li>أدوات القص المستعملة وأدوات التحكم بميزان الخيط.</li>
+                        <li>أنواع الغرز بالتفصيل والتأثيرات الخاصة بالغرز.</li>
+                        <li>تغيير الكثافة يدوياً أو أوتوماتيكياً باستعمال إعدادات البرنامج.</li>
+                        <li>التحكم في ارتفاع الغرز.</li>
+                    </ul>
+                </div>
+            </div>
+
+            
+<div class="grid md:grid-cols-2 gap-8">
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a8 8 0 1 0-16 0 8 8 0 0 0 16 0z"/><path d="M21.5 21.5L18 18"/></svg>
+                        <span>المحور الثالث: أدوات الرسم المتقدمة والزخارف</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>أدوات متقدمة للرسم والتصميم، ورسم الحبال.</li>
+                        <li>أدوات رسم الموتيف ران (البسيط والمركب).</li>
+                        <li>طرق إنشاء مكتبة موتيف وتطبيقها، وإنشاء موتيف تسلسلي أو مساحة.</li>
+                        <li>غرز جديدة: غرزة الرز وغرزة المنشار.</li>
+                        <li>تقنيات طرز العنكبوت واستعمال البياج التقني والفني.</li>
+                        <li>تقنيات الرسم بالحبال في الطرز الأوزبكستاني وتقنيات الرسم بالركل.</li>
+                    </ul>
+                </div>
+
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/><path d="M15 9l-6 6"/><path d="M9 9l6 6"/></svg>
+                        <span>المحور الرابع: تقنية الفتلة والتكرارات</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>الرسم بالحبال الغليظة.</li>
+                        <li>إنشاء أشكال الفتلة البسيطة والمعقدة وطرق التكرارات حسب التصميم.</li>
+                        <li>إنشاء التكرارات الحلزونية والمسارات الأحادية أو المزدوجة.</li>
+                        <li>كسر تصميم الفتلة وإعادة إنشائه، ومعالجة نقاط الربط.</li>
+                        <li>إنشاء مكتبة خاصة بأشكال الفتلة وتحميلها.</li>
+                        <li>إعداد وضبط رشمات الفتلة حسب بترون جديد.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            
+<div class="grid md:grid-cols-2 gap-8">
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+                        <span>المحور الخامس: القصات والمسارات</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>الرسم التقني.</li>
+                        <li>نزع القصات على التسلسل والتفرع.</li>
+                        <li>نزع القصات من رسمات الألوان مع تطبيق رشمة باربار.</li>
+                        <li>نزع المقصات وترتيب الرشمات بخاصية المسارات.</li>
+                        <li>نزع المقصات بخاصية المسار الواحد أو المسارات المتعددة.</li>
+                        <li>أدوات الإنشاء الخاصة وأدوات الفراغات.</li>
+                        <li>خلق مقص آخر غرزة مع وظيفة "قف غزل قصة".</li>
+                    </ul>
+                </div>
+
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg>
+                        <span>المحور السادس: تقنيات متنوعة ومتقدمة</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>تحويل صورة إلى رشمة طرز أو رشمة فتلة عن طريق الويلكوم والكوريل درو.</li>
+                        <li>الكتابة بالعربية، الفرنسية، والرموز بشكل احترافي.</li>
+                        <li>الرسم ثلاثي الأبعاد.</li>
+                        <li>تطبيق رشمة مع وجود بانسر الكورسي.</li>
+                        <li>تطبيق الفتلة على بترون الأميرة مع بانسر.</li>
+                        <li>استعمال Envelope في رسم ذيل السمكة خاصة.</li>
+                    </ul>
+                </div>
+            </div>
+
+            
+<div class="max-w-4xl mx-auto w-full">
+                
+<div class="section-card p-6 rounded-xl shadow-xl">
+                    <h3 class="text-2xl font-bold text-green-400 mb-4 flex items-center space-x-3 space-x-reverse">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17h-5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/><circle cx="12" cy="17" r="3"/></svg>
+                        <span>المحور السابع: غرز الصليب والحساب (Cross Stitch)</span>
+                    </h3>
+                    <ul class="list-disc pr-8 space-y-3 text-gray-300 text-base">
+                        <li>الفرز الحسابية والتعرف على برنامج Cross Stitch.</li>
+                        <li>الرسم باستعمال غرزة الصليب، والغرز الفرنسية والمضعفة.</li>
+                        <li>غرزة الريم، الثلث، النصف، والغرزة الفلسطينية.</li>
+                        <li>تصميم رشمة معقدة ونزع المقصات من غرزة الصليب.</li>
+                        <li>تغيير الكثافة وحجم الغرزة.</li>
+                        <li>الرسم بغرزة الحساب العاصمي.</li>
+                        <li>استيراد بترون إلى غرزة الصليب.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        
+<div class="flex justify-center mt-16 pt-8 border-t border-gray-700/50">
+            <button id="whatsapp-btn-details" class="px-12 py-5 text-2xl font-extrabold rounded-full shadow-2xl transition duration-300 ease-in-out bg-green-500 hover:bg-green-600 text-white transform hover:scale-[1.05] focus:outline-none focus:ring-4 focus:ring-green-500 focus:ring-opacity-50 flex items-center space-x-3 space-x-reverse">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="currentColor" class="text-white"><path d="M12 2C6.48 2 2 6.48 2 12c0 3.12 1.3 5.92 3.42 7.84L4 22l3.84-1.42A9.96 9.96 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm4.72 13.78c-.24.64-1.45 1.25-2.02 1.34-.57.09-1.22.14-1.85-.04-.84-.24-2.58-1.25-3.69-2.93-.36-.55-.18-1.39-.18-1.48-.09-.27-.2-.58-.33-.92-.12-.33-.2-.59-.2-.84-.01-.25-.01-.48.24-.71.18-.16.38-.28.53-.28.15 0 .28-.02.4-.02s.27.05.41.36c.12.3.41 1.05.51 1.25.1.2.16.27.3.49.12.2.33.26.54.12.33-.24.67-.54 1.02-.85.35-.31.69-.58 1.03-.84.35-.25.54-.4.69-.54.15-.14.28-.27.4-.06.12-.06.27-.08.4-.08.13 0 .27 0 .4.04.13.04.28.15.38.27.1.12.2.27.27.4.07.13.1.27.09.4.01.12-.03.27-.09.4-.06.13-.12.28-.22.42-.1.14-.23.3-.34.42z"/></svg>
+                <span>واتساب للطلب السريع الآن!</span>
+            </button>
+        </div>
+    </main>
+
+    <script>
+        // معالج النقر لزر واتساب في صفحة التفاصيل
+        document.getElementById('whatsapp-btn-details').addEventListener('click', function() {
+            // رقم الهاتف الجزائري (مع رمز الدولة)
+            const whatsappNumber = '213795434156';
+            const message = encodeURIComponent('مرحباً، أود التسجيل في دورات الطرز والتصميم بعد الاطلاع على التفاصيل.');
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+            
+            // فتح رابط واتساب في نافذة جديدة
+            window.open(whatsappUrl, '_blank');
+        });
+        
+        // جلب الأيقونات بعد تحميل الصفحة (لأيقونات Lucide)
+        window.onload = function() {
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>

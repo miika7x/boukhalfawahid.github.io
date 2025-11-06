@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOUKHALFA WAHID - دورات الطرز والتصميم</title>
+    <!-- تحميل Tailwind CSS وخط Inter -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* إعداد الخط الافتراضي لـ Inter ودعم RTL */
+        body {
+            font-family: 'Inter', sans-serif;
+            direction: rtl;
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: #fff;
+            
+            /* لون احتياطي داكن */
+            background-color: #000; 
+            
+            /* الخلفية ذات النمط الهندسي */
+            background-image: url('https://i.ibb.co/ymBT5bgS/download-1.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: repeat;
+            background-attachment: fixed; 
+        }
+        
+        /* تطبيق طبقة شبه شفافة داكنة (Overlay) لزيادة وضوح النص الأبيض */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            /* طبقة سوداء بنسبة شفافية 50% */
+            background-color: rgba(0, 0, 0, 0.5); 
+            z-index: -1; 
+        }
+        
+        /* تأثير الظل للنص في العنوان الرئيسي لزيادة الوضوح */
+        .text-shadow-custom {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+        }
+        
+        /* تلوين إنستغرام */
+        .instagram-gradient {
+            background: linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);
+        }
+        
+        /* تأثير الوميض لزر واتساب */
+        @keyframes pulse-slow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(52, 211, 163, 0.7); } 
+            50% { box-shadow: 0 0 0 10px rgba(52, 211, 163, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-slow 2s infinite;
+        }
+
+        /* تأثير Glassmorphism (زجاجي) لبطاقة الوصف */
+        .glass-card {
+            background-color: rgba(255, 255, 255, 0.05); /* خلفية شفافة جداً */
+            backdrop-filter: blur(10px); /* تطبيق الضبابية */
+            -webkit-backdrop-filter: blur(10px); /* دعم متصفحات الويب كيت */
+            border: 1px solid rgba(255, 255, 255, 0.1); /* حدود شفافة */
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2); /* ظل ناعم */
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col items-center pt-12 pb-12 px-4">
+
+    <!-- شريط تنقل بسيط -->
+    <nav class="w-full max-w-4xl flex justify-between items-center mb-10 p-3 rounded-xl glass-card text-sm font-semibold">
+        <div class="text-yellow-400 text-lg">BOUKHALFA WAHID</div>
+        <div class="space-x-4 space-x-reverse text-gray-300">
+            <a href="#" class="hover:text-yellow-400 transition duration-150">الرئيسية</a>
+            <a href="#social-media" class="hover:text-yellow-400 transition duration-150">تواصل معنا</a>
+        </div>
+    </nav>
+    
+    <header class="mb-10 text-center">
+        <!-- الشعار -->
+        <div class="mb-6">
+            <img src="https://i.ibb.co/Wvb4F7Lf/cropped-circle-image.png" 
+                 alt="شعار BOUKHALFA WAHID - الطرز والتصميم"
+                 class="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto border-4 border-yellow-400 object-cover shadow-2xl transform hover:scale-105 transition duration-300">
+        </div>
+        
+        <h1 class="text-4xl md:text-6xl font-extrabold text-white text-shadow-custom tracking-wider">
+            BOUKHALFA WAHID
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-300 mt-2 text-shadow-custom">خبير الطرز والتصميم الرقمي (الويلكوم)</p>
+    </header>
+
+    <!-- أزرار العمل الرئيسية -->
+    <section id="main-buttons" class="flex flex-col sm:flex-row gap-5 mb-12 w-full max-w-lg">
+        <!-- الرابط إلى details.html -->
+        <a href="details.html" class="flex-1 w-full px-8 py-4 text-xl font-extrabold rounded-xl shadow-2xl transition duration-300 ease-in-out bg-yellow-400 hover:bg-yellow-500 text-gray-900 transform hover:scale-[1.05] active:scale-[1.03] focus:outline-none focus:ring-4 focus:ring-yellow-400 focus:ring-opacity-50 flex items-center justify-center">
+            اقرأ تفاصيل الدورة (7 محاور)
+        </a>
+        <!-- زر واتساب للطلب السريع -->
+        <button id="whatsapp-btn" class="flex-1 w-full px-8 py-4 text-xl font-extrabold rounded-xl shadow-2xl transition duration-300 ease-in-out bg-green-500 hover:bg-green-600 text-white transform hover:scale-[1.05] active:scale-[1.03] active:shadow-inner active:shadow-green-800 focus:outline-none focus:ring-4 focus:ring-green-500 focus:ring-opacity-50 whatsapp-pulse">
+            واتساب للطلب السريع
+        </button>
+    </section>
+
+    <!-- قسم معلومات الدورة المختصرة (Glassmorphism Card) -->
+    <section class="max-w-3xl mx-auto p-6 md:p-10 glass-card rounded-3xl text-center shadow-2xl">
+        <h2 class="text-3xl font-bold text-yellow-400 mb-4 text-shadow-custom">وصف مختصر</h2>
+        <p class="text-lg leading-relaxed text-gray-200">
+            دورة متقدمة وشاملة في التصميم الرقمي والطرز (الويلكوم) تبدأ من الصفر وصولاً إلى التقنيات المتقدمة. للمزيد من التفاصيل حول المحاور، المدة، والبرنامج، اضغط على زر "اقرأ تفاصيل الدورة".
+        </p>
+    </section>
+
+    <!-- قسم الأزرار الاجتماعية المدمجة -->
+    <section id="social-media" class="flex flex-wrap justify-center gap-4 mt-16 w-full max-w-3xl">
+        <h2 class="text-xl font-bold text-gray-300 w-full text-center mb-6">تابعنا هنا</h2>
+        
+        <!-- الأزرار الاجتماعية في صف واحد مع تأثيرات تحوم مميزة -->
+        <div class="flex flex-wrap justify-center gap-4 w-full">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/art.design.deco.setif" target="_blank" title="فيسبوك" class="social-btn flex items-center px-6 py-3 text-lg font-bold rounded-xl transition duration-300 ease-in-out bg-[#1877f2]/90 hover:bg-[#1877f2] text-white transform hover:-translate-y-1 shadow-lg hover:shadow-2xl hover:shadow-blue-500/50">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.995 2.005a1.006 1.006 0 0 0-1.005 1.005v3h-3a1 1 0 0 0-1 1v3h-2v3h2v7.995h4v-7.995h3.005l.995-3h-3.995v-3h3a1.006 1.006 0 0 0 1.005-1.005v-3a1.006 1.006 0 0 0-1.005-1.005z"/></svg>
+                <span class="mr-2">فيسبوك</span>
+            </a>
+            
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/boukhalfa.wahid/" target="_blank" title="إنستغرام" class="social-btn flex items-center px-6 py-3 text-lg font-bold rounded-xl transition duration-300 ease-in-out instagram-gradient text-white transform hover:-translate-y-1 shadow-lg hover:shadow-2xl hover:shadow-pink-500/50">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7.74 2.146h8.52a5.6 5.6 0 0 1 5.6 5.6v8.52a5.6 5.6 0 0 1-5.6 5.6H7.74a5.6 5.6 0 0 1-5.6-5.6V7.74a5.6 5.6 0 0 1 5.6-5.6zm.3 2.146a3.46 3.46 0 0 0-3.46 3.46v8.52a3.46 3.46 0 0 0 3.46 3.46h8.52a3.46 3.46 0 0 0 3.46-3.46V7.74a3.46 3.46 0 0 0-3.46-3.46H8.046zm5.954 3.424a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-2zm-3 2a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-2zm-1.5-1.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0zm1.5-1.5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0zm4.5-.5a.5.5 0 1 0 0 1 .5.5 0 0 0 0-1z"/></svg>
+                <span class="mr-2">إنستغرام</span>
+            </a>
+            
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@boukhalfa.wahid" target="_blank" title="تيك توك" class="social-btn flex items-center px-6 py-3 text-lg font-bold rounded-xl transition duration-300 ease-in-out bg-white/10 hover:bg-white/20 text-white transform hover:-translate-y-1 border border-white/20 shadow-lg hover:shadow-2xl hover:shadow-white/20">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21 7.95a1.492 1.492 0 0 0-.69 1.157v3.053a.936.936 0 0 1-.944.945h-4.008V20.1a.9.9 0 0 1-.897.9c-2.31 0-3.92-1.99-3.92-4.52V12.1a3.02 3.02 0 0 0-3.02-3.02h-3.003V6.082a.908.908 0 0 1 .908-.908c1.378 0 2.224.646 2.224 2.054v1.897c.502-.32 1.35-.916 2.224-1.282V4.496a.91.91 0 0 1 .908-.908h3.92c.664 0 1.34.195 1.874.55a4.01 4.01 0 0 1 1.62 1.764L21 7.95z"/></svg>
+                <span class="mr-2">تيك توك</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="mt-20 mb-4 pt-8 border-t border-gray-700/50 w-full flex flex-col items-center justify-center">
+        <p class="text-sm text-gray-500">
+            تصميم وإشراف BOUKHALFA WAHID. جميع الحقوق محفوظة &copy; 2024
+        </p>
+    </footer>
+
+    <script>
+        // معالج النقر على زر واتساب
+        document.getElementById('whatsapp-btn').addEventListener('click', function() {
+            // رقم الهاتف الجزائري (مع رمز الدولة)
+            const whatsappNumber = '213795434156';
+            const message = encodeURIComponent('مرحباً، أود الاستفسار عن دورات الطرز والتصميم.');
+            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${message}`;
+            
+            // فتح رابط واتساب في نافذة جديدة
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
